@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "captured_at_utc": "2026-12-14T07:55:40Z",
+  "hardware": {
+    "system_model": "Titan 18 HX AI A2XWJG",
+    "gpu_name": "NVIDIA GeForce RTX 5090 Laptop GPU",
+    "driver_version": "610.74",
+    "vram_total_mib": 24463.0,
+    "compute_capability": "12.0",
+    "cpu_model": "Intel(R) Core(TM) Ultra 9 285HX",
+    "logical_cpus": 24,
+    "ram_gib": 127.42,
+    "os": "Microsoft Windows 11 Pro 10.0.26300 (Build 26300)",
+    "python_version": "3.13.15"
+  },
+  "runtime": {
+    "llama_cpp_version_line": "version: 1.1.1-dev (build 13121, commit 274bb18ba)",
+    "llama_cpp_build": 13121,
+    "llama_cpp_commit": "274bb18ba",
+    "cuda_device_verified": "CUDA0: NVIDIA GeForce RTX 5090 Laptop GPU (24462 MiB, 23151 MiB free)",
+    "tool_eval_bench_commit": "b081709d44b6b37c1ec62bd107a09f72e19352e1"
+  },
+  "benchmark_policy": {
+    "bind_host": "127.0.0.1",
+    "single_resident_model": true,
+    "idle_vram_threshold_mib": 3000.0,
+    "zero_external_network": true
+  }
+}

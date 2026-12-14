@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rtx5090-local-llm-benchmarks"
+version = "1.0.0"
+description = "Controlled causal RTX 5090 Laptop local LLM benchmark suite, serving forensics journals, and deterministic results verifier."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+  {name = "Galen Coulter-Ledbetter"}
+]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+rtx5090-bench-verify = "rtx5090_benchmarks.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
