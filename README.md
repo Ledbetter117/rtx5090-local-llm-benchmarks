@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="assets/social-banner.png" alt="RTX 5090 Local LLM Benchmarks: Controlled 3-stage llama.cpp b13121 hardware, causal speculation, and tool-use reliability study" width="100%" />
+</div>
+
 # rtx5090-local-llm-benchmarks
 
 Controlled, reproducible 3-stage local LLM benchmark suite, serving forensics journals, and deterministic offline receipt verifier for an **NVIDIA GeForce RTX 5090 Laptop GPU (24 GB VRAM)** running **`llama.cpp b13121`** (`CUDA 13.3 / SM 120`, commit `274bb18ba`) and **`tool-eval-bench`** (pinned commit `b081709d`).
@@ -7,6 +11,10 @@ Every local measurement in `results/` was executed on live local hardware on **D
 ---
 
 ## Headline Measured Results (`RTX 5090 Laptop 24 GB`, `llama.cpp b13121`)
+
+<div align="center">
+  <img src="assets/chart-speed-vs-utility.png" alt="Causal speculation speedups (MTP-2, MTP-4, DFlash) and Speed-vs-Verified-Utility Quadrant derived directly from results JSON receipts" width="100%" />
+</div>
 
 ### Stage 1: Hardware Baseline (`llama-bench`, `pp512` / `tg128`, `r=3`, `q8_0` KV, FA on)
 
